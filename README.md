@@ -19,9 +19,18 @@ script or an LLM agent can write, diff and change, and the renderer is small eno
 (about 5k lines). Modelling comes from [Sculta](https://github.com/wrong-nebula/sculta), a headless
 procedural modeller. Assets come from free CC0 libraries and are fetched on demand.
 
-## Quick start
+## Download
+Prebuilt binaries for macOS (Apple Silicon and Intel), Linux (x86_64 and ARM) and Windows are on the
+[releases page](https://github.com/xuwid/cine/releases/latest). Each archive includes the example scenes:
 ```bash
-git clone <this repo> && cd cine
+tar xzf cine-*.tar.gz && cd cine-*/scenes
+../cine render bhangra.json --frame 100 --preview   # assets download on first run
+```
+On macOS, if the first run is blocked as "unidentified developer": `xattr -d com.apple.quarantine ../cine`.
+
+## Quick start (from source)
+```bash
+git clone https://github.com/xuwid/cine && cd cine
 cargo build --release
 cd scenes
 ../target/release/cine render bhangra.json --frame 100 --preview   # one quick frame, half res, 8 samples
