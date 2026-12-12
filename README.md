@@ -2,7 +2,7 @@
 
 **A tiny path-traced cinematic renderer for code and AI agents.** You describe a shot in one JSON file: models,
 materials, lights, camera moves, rigid-body physics and animated humans. cine renders it to PNG frames and an MP4.
-It runs on the CPU in a single 1.4 MB Rust binary with three crates and no GPU, and it works fine on a 2017 dual-core laptop.
+It runs on the CPU in a single Rust binary under 2 MB with three crates and no GPU, and it works fine on a 2017 dual-core laptop.
 
 [![Video in, performance out: a real dancer (left) and a photo-scanned character re-performing it in cine (right)](docs/eric.gif)](docs/eric.mp4)
 *Left: a stock video of a real dancer. Right: cine's markerless mocap retargeted onto a photo-scanned rigged character
